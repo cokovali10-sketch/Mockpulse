@@ -20,10 +20,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v3
 
       - name: Build
-        run: ./gradlew build --stacktrace
+        run: bash ./gradlew build --stacktrace
 
       - name: Test
-        run: ./gradlew test
+        run: bash ./gradlew test
 
       - name: Package
-        run: ./gradlew createDistributable
+        run: bash ./gradlew createDistributable
