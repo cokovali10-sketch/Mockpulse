@@ -83,7 +83,7 @@ class AppViewModel(private val scope: CoroutineScope) {
                 when (event) {
                     is WsEventParser.WsEvent.Traffic -> {
                         if (!_paused.value) {
-                            _traffic.value = listOf(event.event) + _traffic.value
+                            _traffic.value = (listOf(event.event) + _traffic.value).take(1000)
                         }
                     }
                     is WsEventParser.WsEvent.Breakpoint -> _breakpoints.tryEmit(event)

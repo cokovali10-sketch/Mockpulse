@@ -118,7 +118,7 @@ src/main/kotlin/com/mockpulse/studio/
 
 ## Requirements
 
-- **JDK 17+** (Temurin/Eclipse Adoptium recommended; JDK 21 used in CI)
+- **JDK 21** (Temurin/Eclipse Adoptium recommended)
 - A running **MockPulse** backend exposing `ws://<host>:<port>/__mockpulse/ws` and the `/__mockpulse/*` control-plane REST endpoints
 
 ---
